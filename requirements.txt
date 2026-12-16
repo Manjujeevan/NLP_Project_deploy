@@ -1,7 +1,8 @@
+
 streamlit
 scikit-learn
 pandas
 numpy
 nltk
-gensim
 joblib
+
